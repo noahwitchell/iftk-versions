@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T21:24:54+00:00",
+ "generated": "2026-11-28T21:25:03+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -286,9 +286,9 @@
   },
   "noahstrokah": {
    "name": "NoahStrokah",
-   "mac": "0.1.0-b14",
-   "win": "0.1.0-b14",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahStrokah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "0.1.0-b15",
+   "win": "0.1.0-b15",
+   "notes": "Ramp editor: new All button selects every stop, and the Selected Stop settings now set every selected stop."
   },
   "noahtypah": {
    "name": "NoahTypah",
