@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T21:46:15+00:00",
+ "generated": "2026-12-01T21:46:26+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -106,9 +106,9 @@
   },
   "noahflarah": {
    "name": "NoahFlarah",
-   "mac": "0.8.0-b3",
-   "win": "0.8.0-b3",
-   "notes": "Adds a None preset at the end of the Preset menu that turns every component off, so you can build a flare up by hand. Existing presets and saved projects are unchanged."
+   "mac": "0.9.0-b1",
+   "win": "0.9.0-b1",
+   "notes": "Dust (off by default): floating specks lit by whatever flare light is under them, looping with the flare. Old projects are unchanged."
   },
   "noahflowah": {
    "name": "NoahFlowah",
