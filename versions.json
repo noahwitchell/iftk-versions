@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T10:35:54+00:00",
+ "generated": "2026-12-01T10:36:16+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -115,6 +115,12 @@
    "mac": "1.1.0-b4",
    "win": "1.1.0-b4",
    "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahFlowah control by number now point one control further down; by-name expressions are unaffected."
+  },
+  "noahfoggah": {
+   "name": "NoahFoggah",
+   "mac": "0.1.0-b6",
+   "win": "0.1.0-b6",
+   "notes": "First release (experimental). Procedural low-lying fog lit by the comp's point, spot and parallel lights through the comp camera, with steady drift and living wisps, a Quality slider, and seamless loops."
   },
   "noahglassah": {
    "name": "NoahGlassah",
