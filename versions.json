@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T21:45:46+00:00",
+ "generated": "2026-12-01T21:45:57+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -142,9 +142,9 @@
   },
   "noahgradiah": {
    "name": "NoahGradiah",
-   "mac": "0.1.1",
-   "win": "0.1.1",
-   "notes": "Fixes a crash in After Effects 2026 on Windows when changing Number of Points. The palette editor gains an All button, and the Selected Stop settings now set every selected stop."
+   "mac": "0.1.2",
+   "win": "0.1.2",
+   "notes": "Fixes After Effects crashes (AE 2026/2027 on Windows) when the panel shows or hides controls. Renders are unchanged."
   },
   "noahkaleidah": {
    "name": "NoahKaleidah",
