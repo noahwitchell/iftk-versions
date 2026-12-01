@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T10:36:16+00:00",
+ "generated": "2026-12-01T10:54:49+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -250,9 +250,9 @@
   },
   "noahsingularitah": {
    "name": "NoahSingularitah",
-   "mac": "0.2.0-b2",
-   "win": "0.2.0-b2",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahSingularitah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "0.2.0-b5",
+   "win": "0.2.0-b5",
+   "notes": "New Particles controls: Fine Ring Size and Big Ring Size (separate band widths), Fine Size Random and Fine Scatter. Also adds Line Shape under Lines and Core Glow (0-400%) under Ring Shape. Defaults and saved projects look the same as before."
   },
   "noahsmokah": {
    "name": "NoahSmokah",
