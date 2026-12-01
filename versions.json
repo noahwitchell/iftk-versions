@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T10:34:19+00:00",
+ "generated": "2026-12-01T10:35:54+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -106,9 +106,9 @@
   },
   "noahflarah": {
    "name": "NoahFlarah",
-   "mac": "0.8.0-b2",
-   "win": "0.8.0-b2",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahFlarah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "0.8.0-b3",
+   "win": "0.8.0-b3",
+   "notes": "Adds a None preset at the end of the Preset menu that turns every component off, so you can build a flare up by hand. Existing presets and saved projects are unchanged."
   },
   "noahflowah": {
    "name": "NoahFlowah",
