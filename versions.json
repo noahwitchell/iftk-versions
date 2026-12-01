@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T21:25:03+00:00",
+ "generated": "2026-12-01T10:34:19+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -262,9 +262,9 @@
   },
   "noahsparkah": {
    "name": "NoahSparkah",
-   "mac": "0.10.0-b20",
-   "win": "0.10.0-b20",
-   "notes": "New System Transform twirldown: Pivot, Position, X/Y/Z Rotation and Scale for the whole system. At its defaults the output matches b19 exactly."
+   "mac": "0.10.0-b26",
+   "win": "0.10.0-b26",
+   "notes": "New Channeling and Eddies physics controls, a Sparks preset, and Paste Colors to Selected Layers in Gradient Presets. Trails now outlive their particle, the Seamless loop seam is fixed with lingering particles, and Max Particles counts only living particles. Old projects render the same apart from trails."
   },
   "noahstarah": {
    "name": "NoahStarah",
