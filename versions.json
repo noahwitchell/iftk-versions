@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T10:54:49+00:00",
+ "generated": "2026-12-01T21:45:46+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -202,9 +202,9 @@
   },
   "noahrampah": {
    "name": "NoahRampah",
-   "mac": "1.0.0-b12",
-   "win": "1.0.0-b12",
-   "notes": "New All button selects every stop. Stop Color, Opacity, Intensity, Midpoint and Curve to Next now set every selected stop, so you can change all the curves at once."
+   "mac": "1.0.0-b13",
+   "win": "1.0.0-b13",
+   "notes": "Fixes After Effects crashing (AE 2026/2027 on Windows) with NoahRampah on several layers or when removing it. Renders are unchanged."
   },
   "noahrayah": {
    "name": "NoahRayah",
