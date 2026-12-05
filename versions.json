@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-01T21:46:26+00:00",
+ "generated": "2026-12-05T04:49:57+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -52,9 +52,9 @@
   },
   "noahblowah2": {
    "name": "NoahBlowah",
-   "mac": "2.3.0-b2",
-   "win": "2.3.0-b2",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahBlowah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "2.4.0-b2",
+   "win": "2.4.0-b2",
+   "notes": "New NoahBlowah instances follow the masks (no Type menu; untagged masks are Foliage; a mask's Opacity sets its strength) and use Wind Blows Toward. Older projects keep Type and Wind Direction and render as before. Expressions that pick a NoahBlowah control by number after Wind Direction now point one control further down."
   },
   "noahbridgah": {
    "name": "NoahBridgah",
@@ -349,6 +349,12 @@
    "mac": "1.0.0",
    "win": "1.0.0",
    "notes": "First release in IFTK: installs the Blender export add-on and the AE effect together."
+  },
+  "seamlesstile": {
+   "name": "SeamlessTile",
+   "mac": "0.1.0",
+   "win": "0.1.0",
+   "notes": "First release: Crossfade or Smart Seam (one cut per clip, stable on video), Preserve Contrast, Flatten Lighting, Break Up splats, Tiled 3x3 / Wrap Check views; CUDA (Win) / Metal (Mac) with CPU fallback."
   }
  }
 }
