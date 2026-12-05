@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-05T18:22:44+00:00",
+ "generated": "2026-12-05T23:26:45+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -184,9 +184,9 @@
   },
   "noahplantah": {
    "name": "NoahPlantah",
-   "mac": "2.3.0",
-   "win": "2.3.0",
-   "notes": "2.3.0: first-user fixes from Artun: stem hair count, custom bend profile and lean start, stem UVs without a seam, leaves keep proportions with per-blade UVs, stamens keep disc size and a clear pistil, petal wrap width, plant head size, and a units line in the panel. Existing presets and 2.2.0 scenes look identical."
+   "mac": "2.3.1",
+   "win": "2.3.1",
+   "notes": "Bug fixes: every leaf blade, petal and sepal gets its own 0-1 UV (UV Per Blade works); hair sits on the surface and Hair Count defaults to 300; backlit leaves, stems and bracts glow green, not orange; Stem Nod works as soon as you set it; a disabled leaf layer stays off when you load a preset. Older scenes get the UV and hair fixes on open. Needs Blender 5.2."
   },
   "noahplexah": {
    "name": "NoahPlexah",
