@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T05:54:12+00:00",
+ "generated": "2026-12-09T05:54:24+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -52,9 +52,9 @@
   },
   "noahblowah2": {
    "name": "NoahBlowah",
-   "mac": "2.4.0-b2",
-   "win": "2.4.0-b2",
-   "notes": "New NoahBlowah instances follow the masks (no Type menu; untagged masks are Foliage; a mask's Opacity sets its strength) and use Wind Blows Toward. Older projects keep Type and Wind Direction and render as before. Expressions that pick a NoahBlowah control by number after Wind Direction now point one control further down."
+   "mac": "2.5.0-b1",
+   "win": "2.5.0-b1",
+   "notes": "Groups: masks named G2 / G3 (or tagged with the Main Group / Group 2 / Group 3 buttons) move at that group's Size and Speed (new Groups twirl-down), for two foliage patterns in one shot. Nothing changes until a group is set; old projects render as before. Rig view shows Group 2 dashed and Group 3 dotted."
   },
   "noahbridgah": {
    "name": "NoahBridgah",
