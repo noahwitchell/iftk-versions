@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T04:49:09+00:00",
+ "generated": "2026-12-09T04:49:22+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -274,9 +274,9 @@
   },
   "noahsparkah": {
    "name": "NoahSparkah",
-   "mac": "0.10.0-b26",
-   "win": "0.10.0-b26",
-   "notes": "New Channeling and Eddies physics controls, a Sparks preset, and Paste Colors to Selected Layers in Gradient Presets. Trails now outlive their particle, the Seamless loop seam is fixed with lingering particles, and Max Particles counts only living particles. Old projects render the same apart from trails."
+   "mac": "0.10.0-b29",
+   "win": "0.10.0-b29",
+   "notes": "Dust preset (its box is sized to the comp; use it on a comp-size layer). Steady Loop panel, with Loop Warning moved to the end. Long sprite clips no longer loop a scrap or play at half rate (bigger sprite budget, frames streamed one at a time). Includes 0.10.0-b27 and b28."
   },
   "noahstarah": {
    "name": "NoahStarah",
