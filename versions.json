@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T04:49:22+00:00",
+ "generated": "2026-12-09T04:49:33+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -112,9 +112,9 @@
   },
   "noahflowah": {
    "name": "NoahFlowah",
-   "mac": "1.1.0-b4",
-   "win": "1.1.0-b4",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahFlowah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "1.1.0-b5",
+   "win": "1.1.0-b5",
+   "notes": "New Strength > Amount slider (0-500%, default 100%, keyframeable) scales the distortion with or without a Strength Layer. Mac and Windows now render identically, on the GPU on both (a one-time change to the swirl pattern vs 1.0.x). Expressions that pick a NoahFlowah control by number now point further down; by-name expressions are unaffected."
   },
   "noahfoggah": {
    "name": "NoahFoggah",
