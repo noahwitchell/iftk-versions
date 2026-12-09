@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T23:37:45+00:00",
+ "generated": "2026-12-09T23:38:21+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -316,9 +316,9 @@
   },
   "noahtypah": {
    "name": "NoahTypah",
-   "mac": "0.1.0-b20",
-   "win": "0.1.0-b20",
-   "notes": "Four Off Frame Line styles (Left, Right, Top, Bottom): the whole line slides in from off frame, no fade. 136 styles in all. The panel (0.6.3) shows the new styles, and In/Out labels sit on their own row with remove buttons always showing."
+   "mac": "0.1.0-b22",
+   "win": "0.1.0-b22",
+   "notes": "Fast Letters animation now follows the layer when you move, scale, rotate, retype, resize, change tracking, go 3D or parent it after applying (older layers update when selected). Reapplying a style keeps your tweaked timing; a new Reset timing button sets it back. Off Frame slides no longer pop on the last frame. Panel 0.6.5."
   },
   "noahupscalah": {
    "name": "NoahUpscalah",
