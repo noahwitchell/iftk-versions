@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-05T23:26:45+00:00",
+ "generated": "2026-12-09T04:49:09+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -106,9 +106,9 @@
   },
   "noahflarah": {
    "name": "NoahFlarah",
-   "mac": "0.9.0-b1",
-   "win": "0.9.0-b1",
-   "notes": "Dust (off by default): floating specks lit by whatever flare light is under them, looping with the flare. Old projects are unchanged."
+   "mac": "0.9.0-b3",
+   "win": "0.9.0-b3",
+   "notes": "Completion Feather slider on Halo, Rays and Spike Ball (default 30 = the old softness; old projects unchanged). Rays, Spike Ball and Halo no longer vanish below 100% Completion; they show the pie wedge."
   },
   "noahflowah": {
    "name": "NoahFlowah",
