@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T04:49:33+00:00",
+ "generated": "2026-12-09T05:54:12+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -340,9 +340,9 @@
   },
   "noahwrapah": {
    "name": "NoahWrapah",
-   "mac": "0.3.0-b2",
-   "win": "0.3.0-b2",
-   "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahWrapah control by number now point one control further down; by-name expressions are unaffected."
+   "mac": "0.3.0-b3",
+   "win": "0.3.0-b3",
+   "notes": "The panel now says how to set it up: Foreground Layer is shown as Subject Layer, with a setup line above it (red when it isn't on an adjustment layer or the subject is missing, wrong or above it; amber on a track matte). Renders are unchanged."
   },
   "noahwritah": {
    "name": "NoahWritah",
