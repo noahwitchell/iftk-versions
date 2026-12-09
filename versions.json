@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-09T05:56:02+00:00",
+ "generated": "2026-12-09T23:37:45+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -151,6 +151,12 @@
    "mac": "0.1.0-b7",
    "win": "0.1.0-b7",
    "notes": "Shows at the top of the controls when a newer version is in IFTK. Expressions that pick a NoahKaleidah control by number now point one control further down; by-name expressions are unaffected."
+  },
+  "noahkeyah": {
+   "name": "NoahKeyah",
+   "mac": "0.1.0-b1",
+   "win": "0.1.0-b1",
+   "notes": "First release (experimental). QUICK keys instantly with no extra download; Full keys and Auto Roto need the CorridorKey engine (Info > Install engine, about 6 GB)."
   },
   "noahmappah": {
    "name": "NoahMappah",
