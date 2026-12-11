@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-10T23:30:19+00:00",
+ "generated": "2026-12-11T05:40:05+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -61,6 +61,12 @@
    "mac": "1.5.0",
    "win": "1.5.0",
    "notes": "First release in IFTK: installs the Blender add-on and the AE panel together. 1.5.0 adds guide layers in the render comp."
+  },
+  "noahbulbah": {
+   "name": "NoahBulbah",
+   "mac": "0.1.0-b14",
+   "win": "0.1.0-b14",
+   "notes": "First IFTK release. Blender add-on preps the render; the AE effect chases it with a map, Random Sparkle or Step Chase. Photo mode chases lights from an on/off still pair. Mac+Win CPU."
   },
   "noahchromah": {
    "name": "NoahChromah",
