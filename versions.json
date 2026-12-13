@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-11T05:40:05+00:00",
+ "generated": "2026-12-13T22:27:51+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -25,6 +25,12 @@
    "mac": "1.0.0",
    "win": "1.0.0",
    "notes": "First release as its own tool (it used to be inside Lightgroup Tools). Works on geometry-nodes scatters, snaps to thin truss and poles."
+  },
+  "inkflow": {
+   "name": "InkFlow",
+   "mac": "0.1.0-b34",
+   "win": "0.1.0-b34",
+   "notes": "First experimental release: emitter nulls, obstacle and source layers, Speed/Height gradients with an editor, ripples (Height Map, Lit Surface), seamless Loop / 3-Point / 4-Point; CUDA (Win) / Metal (Mac) with CPU fallback."
   },
   "light_builder": {
    "name": "Light Builder",
