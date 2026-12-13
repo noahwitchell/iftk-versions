@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-13T23:15:29+00:00",
+ "generated": "2026-12-13T23:57:09+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b35",
-   "win": "0.1.0-b35",
-   "notes": "Height Map and Lit Surface now run only the ripples (no ink sim): same result, much faster sims."
+   "mac": "0.1.0-b36",
+   "win": "0.1.0-b36",
+   "notes": "Emitter Shape (Flat Disc), Outline ink, Turbulence (flow + ripples), new ripple views (Normal Map, Height/Lit Colored, Slope, Crests & Troughs), Slope Gradient."
   },
   "light_builder": {
    "name": "Light Builder",
