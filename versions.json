@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T01:23:04+00:00",
+ "generated": "2026-12-14T19:36:44+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b41",
-   "win": "0.1.0-b41",
-   "notes": "Pulse slider renamed Pulse Amount (so expressions and scripts can find it); Pulse tested in AE."
+   "mac": "0.1.0-b42",
+   "win": "0.1.0-b42",
+   "notes": "Fixes the repeating 'Node received more checkout requests than expected' error with an Obstacle or Source Layer in a looping sim."
   },
   "light_builder": {
    "name": "Light Builder",
