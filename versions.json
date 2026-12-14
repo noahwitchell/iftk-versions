@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T20:06:11+00:00",
+ "generated": "2026-12-14T20:40:07+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b43",
-   "win": "0.1.0-b43",
-   "notes": "Source Layer can drive the fluid like the nulls: Outward Push, Push Angle, Push Noise, Layer Outline. Emitter Ink and Push Strength bumps also drive the Source Layer."
+   "mac": "0.1.0-b45",
+   "win": "0.1.0-b45",
+   "notes": "Obstacle and Source Layer can be any layer (text, shape, precomp) without precomposing; their transform is followed. New Layer Motion: the layer's moving edges push the fluid, including animation inside a precomp."
   },
   "light_builder": {
    "name": "Light Builder",
