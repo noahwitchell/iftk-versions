@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T00:41:24+00:00",
+ "generated": "2026-12-14T01:19:39+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b39",
-   "win": "0.1.0-b39",
-   "notes": "New Output: Ink over Ripple Height Colored."
+   "mac": "0.1.0-b40",
+   "win": "0.1.0-b40",
+   "notes": "Pulse section: keyframe Pulse on the beat; % bumps on press depth, radius, ink, push, turbulence, wobble, swirl, shading, ink brightness, gradient shift."
   },
   "light_builder": {
    "name": "Light Builder",
