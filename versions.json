@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T00:11:32+00:00",
+ "generated": "2026-12-14T00:32:27+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b37",
-   "win": "0.1.0-b37",
-   "notes": "Turbulence loops with Loop Type, Ripple Wobble (rings warp, still water stays still), Flow Turbulence only in rippling areas, Outline for ripples and per null."
+   "mac": "0.1.0-b38",
+   "win": "0.1.0-b38",
+   "notes": "Emitters Block Ripples (emitters act as solid objects: flat inside, waves stop at the edge, wake); Outline now set per null."
   },
   "light_builder": {
    "name": "Light Builder",
