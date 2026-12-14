@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-14T20:40:07+00:00",
+ "generated": "2026-12-14T21:24:54+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -28,9 +28,9 @@
   },
   "inkflow": {
    "name": "InkFlow",
-   "mac": "0.1.0-b45",
-   "win": "0.1.0-b45",
-   "notes": "Obstacle and Source Layer can be any layer (text, shape, precomp) without precomposing; their transform is followed. New Layer Motion: the layer's moving edges push the fluid, including animation inside a precomp."
+   "mac": "0.1.0-b47",
+   "win": "0.1.0-b47",
+   "notes": "Fix: changing what's inside an Obstacle or Source Layer (e.g. duplicating text in the precomp) now re-simulates instead of showing the old sim."
   },
   "light_builder": {
    "name": "Light Builder",
