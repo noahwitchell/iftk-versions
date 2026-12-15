@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T10:31:42+00:00",
+ "generated": "2026-12-15T10:32:06+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -328,9 +328,9 @@
   },
   "noahtypah": {
    "name": "NoahTypah",
-   "mac": "0.1.0-b22",
-   "win": "0.1.0-b22",
-   "notes": "Fast Letters animation now follows the layer when you move, scale, rotate, retype, resize, change tracking, go 3D or parent it after applying (older layers update when selected). Reapplying a style keeps your tweaked timing; a new Reset timing button sets it back. Off Frame slides no longer pop on the last frame. Panel 0.6.5."
+   "mac": "0.1.0-b23",
+   "win": "0.1.0-b23",
+   "notes": "Panel fix for a blank 'Engine failed to load': the panel starts fresh on every open, reloads its engine by itself, and shows the real error with what to do. The effect is unchanged."
   },
   "noahupscalah": {
    "name": "NoahUpscalah",
