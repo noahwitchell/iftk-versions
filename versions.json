@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T04:32:57+00:00",
+ "generated": "2026-12-15T04:33:07+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -298,9 +298,9 @@
   },
   "noahsparkah": {
    "name": "NoahSparkah",
-   "mac": "0.10.0-b29",
-   "win": "0.10.0-b29",
-   "notes": "Dust preset (its box is sized to the comp; use it on a comp-size layer). Steady Loop panel, with Loop Warning moved to the end. Long sprite clips no longer loop a scrap or play at half rate (bigger sprite budget, frames streamed one at a time). Includes 0.10.0-b27 and b28."
+   "mac": "0.10.0-b31",
+   "win": "0.10.0-b31",
+   "notes": "All Paths: particles flow along every mask or shape path of the Path Layer, each on its own path, with births split By Length or Evenly. Time Scale: a % slider for true slow motion (50% = half speed); keyframes, followed layers and Glitter stay on real time. Old projects are unchanged. Includes 0.10.0-b30."
   },
   "noahstarah": {
    "name": "NoahStarah",
