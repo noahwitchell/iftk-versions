@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T04:33:17+00:00",
+ "generated": "2026-12-15T10:31:27+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -118,9 +118,9 @@
   },
   "noahflarah": {
    "name": "NoahFlarah",
-   "mac": "0.10.0-b2",
-   "win": "0.10.0-b2",
-   "notes": "New Source: Bright Spots puts a flare on every bright point of a layer (light walls, practicals), stronger for bigger and brighter lights. New Light Wall preset has no ghosts, so busy walls don't bloom. Old projects are unchanged."
+   "mac": "0.10.0-b4",
+   "win": "0.10.0-b4",
+   "notes": "Bright Spots: flares hold steady instead of jittering, and many flares draw about twice as fast. One flare per bulb, Max Flares up to 5000, Max Length skips tubes and neon, and Thin Out replaces Spot Spacing. Includes 0.10.0-b3."
   },
   "noahflowah": {
    "name": "NoahFlowah",
