@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T10:31:27+00:00",
+ "generated": "2026-12-15T10:31:42+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -70,9 +70,9 @@
   },
   "noahbulbah": {
    "name": "NoahBulbah",
-   "mac": "0.1.0-b14",
-   "win": "0.1.0-b14",
-   "notes": "First IFTK release. Blender add-on preps the render; the AE effect chases it with a map, Random Sparkle or Step Chase. Photo mode chases lights from an on/off still pair. Mac+Win CPU."
+   "mac": "0.1.0-b22",
+   "win": "0.1.0-b22",
+   "notes": "Tubes and strip lights now work in Blender scenes: each tube fires whole, alongside round bulbs. Up to 48 light passes (Max Passes). Prep keeps your own passes and compositor nodes. Adds Loop / Loop Start for seamless Random Sparkle and Step Chase, and Large Lights in Photo mode, which can split big windows and doorways into small lights. Fixes Auto EXR Color misreading some linear EXRs."
   },
   "noahchromah": {
    "name": "NoahChromah",
