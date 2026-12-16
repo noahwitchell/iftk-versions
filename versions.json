@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-15T10:32:06+00:00",
+ "generated": "2026-12-16T01:42:32+00:00",
  "tools": {
   "chasemaker": {
    "name": "ChaseMaker",
@@ -118,9 +118,9 @@
   },
   "noahflarah": {
    "name": "NoahFlarah",
-   "mac": "0.10.0-b4",
-   "win": "0.10.0-b4",
-   "notes": "Bright Spots: flares hold steady instead of jittering, and many flares draw about twice as fast. One flare per bulb, Max Flares up to 5000, Max Length skips tubes and neon, and Thin Out replaces Spot Spacing. Includes 0.10.0-b3."
+   "mac": "0.10.0-b6",
+   "win": "0.10.0-b6",
+   "notes": "Bright Spots: dim and unlit lights no longer get a small flare, and lights at white get their full flare at any Threshold up to about 90%. Existing Bright Spots projects will change look: white lights flare much stronger at the default 90% Threshold, so lower Intensity if needed. Spot Layer set to NoahFlarah's own layer now includes the effects above it. Fixes blocks of invalid pixels on Mac GPUs. Guide updated."
   },
   "noahflowah": {
    "name": "NoahFlowah",
